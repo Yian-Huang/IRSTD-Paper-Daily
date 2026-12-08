@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-> Updated on 2026.12.07
+> Updated on 2026.12.08
 > Usage instructions: [here](./README.md#usage)
 
 <details>
@@ -15,6 +15,11 @@
 
 ## IRSTD
 
+- 2026-12-07, **Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**, Yiming Zhu et.al., Paper: [http://arxiv.org/abs/2612.11300](http://arxiv.org/abs/2612.11300)
+- 2026-12-07, **FuseBack: Fusion-to-Encoder Feedback for RGB-IR Object Detection**, Xianhui Liu et.al., Paper: [http://arxiv.org/abs/2612.11157](http://arxiv.org/abs/2612.11157)
+- 2026-12-07, **Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**, Xiang Zhou et.al., Paper: [http://arxiv.org/abs/2612.10663](http://arxiv.org/abs/2612.10663)
+- 2026-12-07, **Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**, Guoyi Zhang et.al., Paper: [http://arxiv.org/abs/2612.10532](http://arxiv.org/abs/2612.10532), Code: **[https://github.com/AVP-Group/AVP-IR-Wake-Seg](https://github.com/AVP-Group/AVP-IR-Wake-Seg)**
+- 2026-12-06, **FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**, Hrishikesh Singh et.al., Paper: [http://arxiv.org/abs/2612.09646](http://arxiv.org/abs/2612.09646), Code: **[https://github.com/PopeyeURS/ulyssescaballes-mpv.config](https://github.com/PopeyeURS/ulyssescaballes-mpv.config)**
 - 2026-11-19, **Verifying Before Enhancing: Target Evidence Chain Verification for Infrared Small Target Detection**, Jiayi Zuo et.al., Paper: [http://arxiv.org/abs/2611.25724](http://arxiv.org/abs/2611.25724)
 - 2026-11-12, **What Limits Thermal Infrared Drone Detection? A Cross-Dataset Benchmark Analysis**, Tamara R. Lenhard et.al., Paper: [http://arxiv.org/abs/2611.16724](http://arxiv.org/abs/2611.16724)
 - 2026-11-08, **Dual-Granularity Semantic Prompting for Language Guidance Infrared Small Target Detection**, Zixuan Wang et.al., Paper: [http://arxiv.org/abs/2511.19306](http://arxiv.org/abs/2511.19306)
