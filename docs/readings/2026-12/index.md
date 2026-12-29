@@ -1,7 +1,7 @@
 # 2026 年 12 月 IRSTD 论文阅读索引
 
 > **来源**：[IRSTD-Paper-Daily](https://github.com/Yian-Huang/IRSTD-Paper-Daily)（2026-12-28 更新）中 `publish_date` 为 2026-12 的 9 篇论文。
-> **处理**：全部下载 PDF → 抽取全文 → 按统一模板写中文精读（含英文摘要原文）。每篇 112–165 行，共约 1,250 行。
+> **处理**：全部下载 PDF → 抽取全文 → 按统一模板写中文精读（含英文摘要原文）。每篇 112–165 行，共约 1,270 行。
 > **日期说明**：以论文 `publish_date`（arXiv 提交日）为准；其中 RPCANet++ 为 2025-08 首发、2026-12-23 更新，ATMD 为 2026-12-11 的 v4。
 
 ---
@@ -82,7 +82,7 @@
 | 文件 | 行数 | 内容 |
 |---|---|---|
 | [01_FAINT_红外小目标视频生成与数据集.md](01_FAINT_红外小目标视频生成与数据集.md) | 154 | 生成器、12 类因子、5 语料、掩膜实验 |
-| [02_SaliencyConditioned_显著性条件非线性表征.md](02_SaliencyConditioned_显著性条件非线性表征.md) | 144 | DLCE-Attn、SG-KANB、IR-SSKAL |
+| [02_SaliencyConditioned_显著性条件非线性表征.md](02_SaliencyConditioned_显著性条件非线性表征.md) | 159 | DLCE-Attn、SG-KANB、IR-SSKAL |
 | [03_FuseBack_RGBIR检测反馈融合.md](03_FuseBack_RGBIR检测反馈融合.md) | 119 | SSP、MDFF、UAV2UAV |
 | [04_AntiSubmarine_红外反潜检测基准.md](04_AntiSubmarine_红外反潜检测基准.md) | 129 | AVP-IR-Wake-Seg、LRNet |
 | [05_ATMD_流式多帧红外小目标蒸馏.md](05_ATMD_流式多帧红外小目标蒸馏.md) | 160 | TGSMNet、ATMD、TSFiLM |
