@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 > 每月精读：[here](./docs/readings/)
 
@@ -15,6 +15,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**Infrared Small Target Tracking under Arbitrary One-to-Many Separation**|Fei Feng et.al.|[2612.42811](http://arxiv.org/abs/2612.42811)|[link](https://github.com/feifeng3989/SepTracker)|
 |**2026-12-23**|**Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method**|Yuji Wang et.al.|[2612.38237](http://arxiv.org/abs/2612.38237)|null|
 |**2026-12-23**|**RPCANet++: Deep Interpretable Robust PCA for Sparse Object Segmentation**|Fengyi Wu et.al.|[2508.04190](http://arxiv.org/abs/2508.04190)|[link](https://github.com/fengyiwu98/RPCANet)|
 |**2026-12-22**|**IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[2612.16212](http://arxiv.org/abs/2612.16212)|[link](https://github.com/fuyimin96/IRSTD-Agent)|
@@ -139,7 +140,7 @@
 |**2025-02-20**|**Deep learning based infrared small object segmentation: Challenges and future directions**|Zhengeng Yang et.al.|[2502.14168](http://arxiv.org/abs/2502.14168)|null|
 |**2025-02-02**|**Spatio-Temporal Progressive Attention Model for EEG Classification in Rapid Serial Visual Presentation Task**|Yang Li et.al.|[2502.00730](http://arxiv.org/abs/2502.00730)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Yian-Huang/IRSTD-Paper-Daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Yian-Huang/IRSTD-Paper-Daily/contributors

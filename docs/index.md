@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./README.md#usage)
 > 每月精读：[here](./readings/)
 
@@ -10,6 +10,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**Infrared Small Target Tracking under Arbitrary One-to-Many Separation**|Fei Feng et.al.|[2612.42811](http://arxiv.org/abs/2612.42811)|[link](https://github.com/feifeng3989/SepTracker)|
 |**2026-12-23**|**Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method**|Yuji Wang et.al.|[2612.38237](http://arxiv.org/abs/2612.38237)|null|
 |**2026-12-23**|**RPCANet++: Deep Interpretable Robust PCA for Sparse Object Segmentation**|Fengyi Wu et.al.|[2508.04190](http://arxiv.org/abs/2508.04190)|[link](https://github.com/fengyiwu98/RPCANet)|
 |**2026-12-22**|**IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[2612.16212](http://arxiv.org/abs/2612.16212)|[link](https://github.com/fuyimin96/IRSTD-Agent)|

@@ -1106,6 +1106,15 @@
       "authors": "Fengyi Wu, Yimian Dai, Tianfang Zhang, Yixuan Ding, Jian Yang, Ming-Ming Cheng, Zhenming Peng",
       "url": "http://arxiv.org/abs/2508.04190",
       "code": "https://github.com/fengyiwu98/RPCANet"
+    },
+    "2612.42811": {
+      "id": "2612.42811",
+      "publish_date": "2026-12-26",
+      "title": "Infrared Small Target Tracking under Arbitrary One-to-Many Separation",
+      "first_author": "Fei Feng",
+      "authors": "Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li, Weidong Sheng, Kehua Guo, Yimian Dai",
+      "url": "http://arxiv.org/abs/2612.42811",
+      "code": "https://github.com/feifeng3989/SepTracker"
     }
   }
 }
