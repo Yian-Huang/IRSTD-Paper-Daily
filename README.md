@@ -1,5 +1,6 @@
 ## Updated on 2026.12.28
 > Usage instructions: [here](./docs/README.md#usage)
+> 每月精读：[here](./docs/readings/)
 
 本项目可开启微信和邮箱推送，具体配置请参阅[使用说明](./docs/README.md#usage)。
 

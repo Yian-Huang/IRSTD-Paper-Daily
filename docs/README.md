@@ -8,6 +8,10 @@ JSON、增量状态和三种输出：
 - `docs/index.md`：可选的 GitHub Pages 页面。
 - `docs/wechat.md`：沿用 `cv-arxiv-daily` 的微信版条目格式，便于复制到微信文章或群消息。
 
+## 每月精读
+
+- [2026 年 12 月：9 篇 IRSTD 论文初读](./readings/2026-12/)：逐篇中文精读（含英文摘要），覆盖视频生成、RGB-IR 检测、流式多帧、域增量、Agent、深度展开等方向。
+
 ## Usage
 
 ### 快速开始

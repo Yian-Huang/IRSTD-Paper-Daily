@@ -4,6 +4,7 @@ layout: default
 
 ## Updated on 2026.12.28
 > Usage instructions: [here](./README.md#usage)
+> 每月精读：[here](./readings/)
 
 ## IRSTD
 

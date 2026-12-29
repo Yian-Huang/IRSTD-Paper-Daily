@@ -166,6 +166,8 @@ def render_markdown(
     lines.append(f"## Updated on {today}")
     usage_path = "./README.md#usage" if format == "web" else "./docs/README.md#usage"
     lines.append(f"> Usage instructions: [here]({usage_path})")
+    reading_path = "./readings/" if format == "web" else "./docs/readings/"
+    lines.append(f"> 每月精读：[here]({reading_path})")
     lines.append("")
 
     if format == "readme":
