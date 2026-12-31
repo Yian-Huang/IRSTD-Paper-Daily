@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./README.md#usage)
 > 每月精读：[here](./readings/)
 
